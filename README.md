@@ -1,0 +1,52 @@
+# 3D Design — bibliotecă tehnică
+
+Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering, fabricație aditivă FDM și validarea pieselor funcționale.
+
+## Principii
+
+- Prioritate egală pentru piese auto/mecanice și produse comerciale.
+- Separarea faptelor documentate de recomandările inginerești orientative și de ipotezele care necesită testare.
+- Nicio toleranță, dimensiune sau proprietate de material nu este tratată ca universală fără o sursă și un context de aplicare.
+- Pentru fiecare proiect funcțional se păstrează geometria CAD parametrică, versiunea materialului, imprimanta, profilul de proces și rezultatele măsurătorilor.
+- Codul și modelele externe nu se reutilizează comercial înainte de verificarea licenței și a provenienței.
+
+## Domenii
+
+| Cod | Domeniu | Conținut |
+|---|---|---|
+| M01 | Măsurare și reverse engineering | Șubler, micrometru, calibre, scanare, fotografii, repere și incertitudine |
+| C01 | CAD parametric | Schițe constrânse, parametri, arbori de operații, Fusion, Blender |
+| M01-MEC | Piese auto și mecanice | Clipsuri, snap-fit, cleme, prinderi, filete, inserții, carcase |
+| P01 | Produse comerciale | Decor, mobilier, iluminat, semnalistică, accesorii |
+| T01 | Toleranțe și comportament mecanic | Ajustaje, jocuri, contracție, rezistență, anizotropie, oboseală |
+| F01 | Materiale FDM | PLA, PETG, ABS/ASA, TPU, PA și materiale compozite |
+| G01 | Geometrie și export | Manifold, auto-intersecții, pereți, STEP/STL/3MF |
+| PRT01 | Procese și imprimante | Bambu X1 Carbon, P2S, H2D și Dowell DM1220-20 Pro |
+
+## Fișe tehnice
+
+- [Snap-fit FDM: dimensionare, orientare și validare](mechanical/snap-fits-fdm.md)
+
+## Echipamente de fabricație urmărite
+
+- Bambu Lab X1 Carbon
+- 2 × Bambu Lab P2S
+- Bambu Lab H2D cu laser
+- Dowell DM1220-20 Pro, duză de 1,6 mm
+
+Compatibilitatea și parametrii de proces se verifică pentru fiecare configurație concretă; nu se transferă automat între imprimante.
+
+## Convenții de documentare
+
+Fiecare fișă trebuie să includă:
+1. principiul tehnic și domeniul de valabilitate;
+2. pașii de lucru și instrumentele software;
+3. formule și valori numai cu sursă sau justificare;
+4. riscuri și moduri de defectare;
+5. exemplu practic;
+6. verificări prin măsurare, prototip sau test;
+7. surse, versiuni, date și licențe.
+
+## Starea licenței repository-ului
+
+Repository-ul nu avea fișier LICENSE la momentul inițializării documentației. Nu se presupune implicit o licență pentru materialele adăugate aici; alegerea și publicarea unei licențe rămân o decizie a proprietarului repository-ului.
