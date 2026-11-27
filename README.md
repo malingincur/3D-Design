@@ -26,6 +26,7 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 ## Fișe tehnice
 
 - [Snap-fit FDM: dimensionare, orientare și validare](mechanical/snap-fits-fdm.md)
+- [Inserții filetate heat-set în piese FDM](mechanical/threaded-inserts-fdm.md)
 
 ## Echipamente de fabricație urmărite
 
