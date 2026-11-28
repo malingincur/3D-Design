@@ -25,8 +25,9 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 
 ## Fișe tehnice
 
-- [Snap-fit FDM: dimensionare, orientare și validare](mechanical/snap-fits-fdm.md)
-- [Inserții filetate heat-set în piese FDM](mechanical/threaded-inserts-fdm.md)
+- [Snap-fit FDM: dimensionare, orientare și validare](docs/mechanical/snap-fits-fdm.md)
+- [Inserții filetate heat-set în piese FDM](docs/mechanical/threaded-inserts-fdm.md)
+- [Îmbinări filetate FDM: filet imprimat, șuruburi pentru plastic și piulițe captive](docs/mechanical/printed-threaded-joints-fdm.md)
 
 ## Echipamente de fabricație urmărite
 
@@ -50,4 +51,4 @@ Fiecare fișă trebuie să includă:
 
 ## Starea licenței repository-ului
 
-Repository-ul nu avea fișier LICENSE la momentul inițializării documentației. Nu se presupune implicit o licență pentru materialele adăugate aici; alegerea și publicarea unei licențe rămân o decizie a proprietarului repository-ului.
+Repository-ul nu are un fișier LICENSE. Nu se presupune implicit o licență pentru materialele adăugate aici; alegerea și publicarea unei licențe rămân o decizie a proprietarului repository-ului.
