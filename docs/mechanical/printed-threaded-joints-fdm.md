@@ -64,7 +64,7 @@ Nu confunda:
 
 EJOT descrie DELTA PT ca șurub pentru fixare directă în termoplastice. Geometria flancului de 20°/30° este proiectată să reducă tensiunea radială față de flancurile uzuale de 60°. Broșura oferă pentru această familie o regulă de pre-dimensionare a pilotului:
 
-**d_b ≈ 0,8 × d_1 + toleranța diametrului șurubului**
+**d_b = 0,8 × d_1 ± toleranța diametrului șurubului**
 
 Pentru materiale armate sau mai rezistente, documentația menționează că pilotul poate ajunge până la aproximativ **0,88 × d_1**. Zona de intrare/counterbore reduce concentrarea tensiunii la margine și ghidează începutul formării filetului.
 
@@ -88,13 +88,13 @@ Măsoară piulița reală sau folosește desenul furnizorului. Parametrii esenț
 - buza de retenție;
 - gaura coaxială pentru șurub.
 
-ISO 4032:2023 definește piulițe hexagonale normale din oțel și inox cu filet metric grosier M5–M39. M3 și M4 nu sunt în domeniul principal al acestei ediții; pentru ele se folosesc desenele producătorului sau măsurători ale piuliței concrete. Colțurile și teșiturile reale nu sunt un hexagon matematic perfect.
+ISO 4032:2023 definește piulițe hexagonale normale din oțel și inox cu filet metric grosier M5–M39. M3 și M4 sunt sub M5 și apar numai în Anexa A informativă; pentru dimensiunile funcționale ale buzunarului se folosesc desenele producătorului sau măsurători ale piuliței concrete. Colțurile și teșiturile reale nu sunt un hexagon matematic perfect.
 
 ISO 273:1979 stabilește serii de diametre pentru găuri de trecere generale; ediția a fost confirmată în 2024. Standardul ajută la gaura de trecere din piesa pereche, nu dimensionează buzunarul piuliței și nu compensează contracția FDM.
 
 ### Joc și orientare
 
-Nu există un clearance universal pentru hexagon. Kapy Academy indică pentru o duză de 0,4 mm un punct de pornire de +0,1…+0,15 mm peste dimensiunea peste fețe. Este un reper practic, nu standard sau specificație Bambu.
+Nu există un clearance universal pentru hexagon. Kapy Academy indică pentru o duză de 0,4 mm un punct de pornire de +0,1…+0,15 mm peste dimensiunea peste fețe. Este un reper practic, nu standard sau specificație Bambu. Același ghid afirmă că filetele FDM cedează după câteva strângeri și nu țin sub M6; această formulare este prea generală pentru a deveni regulă de proiectare, deoarece nu oferă un set de probe reprezentative pentru imprimantele și materialele noastre. Folosim doar clearance-ul publicat ca punct de pornire pentru un coupon, nu verdictul general despre toate filetele FDM.
 
 Protocol:
 1. măsoară piulița;
@@ -234,7 +234,7 @@ Pentru Dowell cu duză de 1,6 mm, nu scala liniar clearance-ul de la duza de 0,4
 3. **Śliwka & Wójcik (2025/2026), Load-Bearing Assessment of Threads in 3D-Printed Polymer Elements:** https://doi.org/10.3390/polym18010112  
    MDPI, Polymers 18(1), 112; publicat online la 30 decembrie 2025. Articol open access CC BY. Dacă se reutilizează conținut/figuri, trebuie atribuită sursa și indicată licența.
 
-4. **ASTM D6117-24 — Standard Test Methods for Mechanical Fasteners in Plastic Lumber and Shapes:** https://store.astm.org/d6117-18.html  
+4. **ASTM D6117-24 — Standard Test Methods for Mechanical Fasteners in Plastic Lumber and Shapes:** https://store.astm.org/d6117-24.html  
    Pagina ASTM indică D6117-24 drept ediție activă; textul standardului este protejat și se achiziționează separat.
 
 5. **ISO 16047:2005 — Fasteners — Torque/clamp force testing:** https://www.iso.org/standard/27788.html  
