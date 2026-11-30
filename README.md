@@ -14,21 +14,21 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 
 | Cod | Domeniu | Conținut |
 |---|---|---|
-| M01 | Măsurare și reverse engineering | Șubler, micrometru, calibre, scanare, fotografii, repere și incertitudine |
+| M01 | Măsurare și reverse engineering | Șubler, micrometru, calibre, scanare, fotografii, repere, incertitudine și metrologie dimensională FDM |
 | C01 | CAD parametric | Schițe constrânse, parametri, arbori de operații, Fusion, Blender |
 | M01-MEC | Piese auto și mecanice | Clipsuri, snap-fit, cleme, prinderi, filete, inserții, carcase |
 | P01 | Produse comerciale | Decor, mobilier, iluminat, semnalistică, accesorii |
 | T01 | Toleranțe și comportament mecanic | Ajustaje, jocuri, contracție, rezistență, anizotropie, oboseală, fluaj și relaxarea îmbinărilor |
 | F01 | Materiale FDM | PLA, PETG, ABS/ASA, TPU, PA și materiale compozite |
 | G01 | Geometrie și export | Manifold, auto-intersecții, pereți, STEP/STL/3MF |
-| PRT01 | Procese și imprimante | Bambu X1 Carbon, P2S, H2D și Dowell DM1220-20 Pro |
+| PRT01 | Procese și imprimante | Bambu X1 Carbon, P2S, H2D, Dowell DM1220-20 Pro, calibrare și capabilitate dimensională |
 
 ## Fișe tehnice
 
 - [Snap-fit FDM: dimensionare, orientare și validare](docs/mechanical/snap-fits-fdm.md)
 - [Inserții filetate heat-set în piese FDM](docs/mechanical/threaded-inserts-fdm.md)
 - [Îmbinări filetate FDM: filet imprimat, șuruburi pentru plastic și piulițe captive](docs/mechanical/printed-threaded-joints-fdm.md)
-- [Fluaj, relaxarea tensiunii și slăbirea la vibrații în îmbinări FDM](docs/mechanical/creep-stress-relaxation-vibration-fdm.md)
+- [Fluaj, relaxarea tensiunii și slăbirea la vibrații în îmbinări FDM](docs/mechanical/creep-stress-relaxation-vibration-fdm.md)\n- [Calibrare dimensională FDM: metrologie, contracție și compensare XY](docs/process/dimensional-calibration-fdm.md)
 
 ## Echipamente de fabricație urmărite
 
