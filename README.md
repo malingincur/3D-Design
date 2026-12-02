@@ -18,7 +18,7 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 | C01 | CAD parametric | Schițe constrânse, parametri, arbori de operații, Fusion, Blender |
 | M01-MEC | Piese auto și mecanice | Clipsuri, snap-fit, cleme, prinderi, filete, inserții, carcase |
 | P01 | Produse comerciale | Decor, mobilier, iluminat, semnalistică, accesorii |
-| T01 | Toleranțe și comportament mecanic | Ajustaje, jocuri, contracție, rezistență, anizotropie, oboseală, fluaj și relaxarea îmbinărilor, GD&T și datum-uri |
+| T01 | Toleranțe și comportament mecanic | Ajustaje, jocuri, contracție, rezistență, anizotropie, oboseală, fluaj și relaxarea îmbinărilor, GD&T, datum-uri, tolerance stack-up și calibre funcționale |
 | F01 | Materiale FDM | PLA, PETG, ABS/ASA, TPU, PA și materiale compozite |
 | G01 | Geometrie și export | Manifold, auto-intersecții, pereți, STEP/STL/3MF |
 | PRT01 | Procese și imprimante | Bambu X1 Carbon, P2S, H2D, Dowell DM1220-20 Pro, calibrare și capabilitate dimensională |
@@ -31,6 +31,7 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 - [Fluaj, relaxarea tensiunii și slăbirea la vibrații în îmbinări FDM](docs/mechanical/creep-stress-relaxation-vibration-fdm.md)
 - [Calibrare dimensională FDM: metrologie, contracție și compensare XY](docs/process/dimensional-calibration-fdm.md)
 - [GD&T, datum-uri și toleranțe geometrice în Fusion / FreeCAD](docs/process/gdt-datums-tolerancing-fusion-freecad.md)
+- [Analiza lanțurilor de toleranțe și calibre funcționale GO/NO-GO](docs/process/tolerance-stackup-functional-gauges.md)
 
 ## Echipamente de fabricație urmărite
 
