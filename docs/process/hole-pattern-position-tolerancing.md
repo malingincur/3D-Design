@@ -165,7 +165,6 @@ Documentația Autodesk este proprietară. Issue-urile FreeCAD sunt publice; nu s
 
 - ISO 5458:2018: https://www.iso.org/standard/65559.html
 - ISO 1101:2017: https://www.iso.org/standard/66777.html
-- ISO 5459:2024: https://www.iso.org/standard/878ಿತ್ತು.html
 - Autodesk Fusion — Hole: https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/GUID-0DFCBD4F-5130-4CC9-B1A7-23C88147752A.htm
 - Autodesk Fusion — Dimension reference: https://help.autodesk.com/cloudhelp/ENU/Fusion-Drawing/files/DWG-REF-DIMENSION-DLG.htm
 - FreeCAD PMI proposal: https://github.com/FreeCAD/FreeCAD/issues/29772
