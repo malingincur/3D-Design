@@ -32,6 +32,7 @@ Bibliotecă cumulativă de cercetare pentru proiectare CAD, reverse engineering,
 - [Calibrare dimensională FDM: metrologie, contracție și compensare XY](docs/process/dimensional-calibration-fdm.md)
 - [GD&T, datum-uri și toleranțe geometrice în Fusion / FreeCAD](docs/process/gdt-datums-tolerancing-fusion-freecad.md)
 - [Analiza lanțurilor de toleranțe și calibre funcționale GO/NO-GO](docs/process/tolerance-stackup-functional-gauges.md)
+- [Poziția găurilor, pattern-uri și toleranțe geometrice 2D/3D](docs/process/hole-pattern-position-tolerancing.md)
 
 ## Echipamente de fabricație urmărite
 
